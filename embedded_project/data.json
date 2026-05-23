@@ -1,0 +1,11 @@
+{
+  "sensor_data": {
+    "temperature": 38.5,
+    "humidity": 22.0,
+    "pressure": 1012.5,
+    "lightIntensity": 85,
+    "isGlobalAutoMode": false,
+    "relays": [false, false, false, false, false, false, false, false],
+    "relayAutoModes": [false, false, false, false, false, false, false, false]
+  }
+}
